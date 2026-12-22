@@ -2,6 +2,12 @@
 
 Os itens marcados com **(app)** valem para o app do Windows; **(celular)**, para o Maestro de bolso; **(plugin)**, para o plugin.
 
+## 0.3.4 (22/12/2026)
+
+- Voz: o Maestro percebe o fim da fala pelo volume, mesmo quando o ditado do Windows não responde. **(app)**
+- Voz: se o Windows não devolver texto e a transcrição neste PC estiver instalada, o app usa ela no lugar. **(app)**
+- Voz: avisa quando não chega som e mostra qual microfone está em uso. **(app)**
+
 ## 0.3.3 (22/12/2026)
 
 - Voz pelo ditado do Windows: o texto aparece enquanto você fala, sem baixar nada. O áudio vai para o serviço de fala da Microsoft, e o Maestro avisa isso no primeiro uso. **(app)**
