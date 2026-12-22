@@ -2,6 +2,12 @@
 
 Os itens marcados com **(app)** valem para o app do Windows; **(celular)**, para o Maestro de bolso; **(plugin)**, para o plugin.
 
+## 0.3.3 (22/12/2026)
+
+- Voz pelo ditado do Windows: o texto aparece enquanto você fala, sem baixar nada. O áudio vai para o serviço de fala da Microsoft, e o Maestro avisa isso no primeiro uso. **(app)**
+- O microfone para sozinho quando você termina de falar. `Ctrl+Espaço` liga e desliga; segurando, grava até soltar. **(app)**
+- A transcrição só no seu PC continua disponível na Configuração, agora mais rápida e com menos erros. **(app)**
+
 ## 0.3.2 (22/12/2026)
 
 - A tela inicial e o painel da direita agora indicam o botão Orquestrar para começar um trabalho, sem precisar digitar comandos. **(app)**

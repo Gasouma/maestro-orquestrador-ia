@@ -30,7 +30,7 @@ Você precisa de Windows 10 ou 11 e de uma conta do Claude com acesso ao Claude 
 3. Leia o plano. Se gostar, responda "aprovado"; se não, diga o que mudar.
 4. Acompanhe os agentes no painel da direita.
 
-Para uma pergunta rápida, clique em **Novo** e converse normalmente. O app também transcreve áudio no próprio computador, mostra quanto do seu plano do Claude já foi usado e tem 10 temas.
+Para uma pergunta rápida, clique em **Novo** e converse normalmente. O app também aceita mensagens por voz (pelo ditado do Windows, que usa o serviço da Microsoft, ou só no seu computador), mostra quanto do seu plano do Claude já foi usado e tem 10 temas.
 
 ## Como funciona
 
