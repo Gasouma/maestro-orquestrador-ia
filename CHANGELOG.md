@@ -2,6 +2,11 @@
 
 Os itens marcados com **(app)** valem para o app do Windows; **(celular)**, para o Maestro de bolso; **(plugin)**, para o plugin.
 
+## 0.3.2 (22/12/2026)
+
+- A tela inicial e o painel da direita agora indicam o botão Orquestrar para começar um trabalho, sem precisar digitar comandos. **(app)**
+- Ícones do topo com mais contraste no Maestro de bolso. **(celular)**
+
 ## 0.3.1 (22/12/2026)
 
 - O app para Windows agora está disponível para baixar, e o botão Atualizar encontra as versões novas. **(app)**

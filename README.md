@@ -2,29 +2,35 @@
 
 <h1 align="center">Maestro - Orquestrador de IA by Gasouma</h1>
 
-<p align="center">Um coordenador e 11 especialistas trabalhando dentro do seu Claude Code, em português.</p>
+<p align="center">Um app para Windows com um coordenador e 11 agentes especialistas trabalhando nos seus projetos, em português.</p>
 
 O Maestro transforma um pedido grande num plano que você aprova antes de gastar. Ele junta o contexto, tira as dúvidas, escolhe quem faz cada parte, mostra o custo estimado em tokens e avisa de antemão as permissões que vai precisar.
 
-> Projeto independente, sem vínculo com a Anthropic. Ele funciona dentro do Claude Code que você já tem, com a sua conta.
+> Projeto independente, sem vínculo com a Anthropic. Ele usa o Claude Code instalado no seu computador, com a sua conta.
 
-## Instalar
+<p align="center"><a href="https://github.com/Gasouma/maestro-orquestrador-ia/releases/latest/download/Maestro-Setup.exe"><b>Baixar o Maestro para Windows</b></a></p>
 
-Você precisa do [Claude Code](https://code.claude.com/docs/en/setup) instalado e logado. Dentro dele, rode:
+<p align="center"><img src="imagens/app.png" alt="App do Maestro com o tema Padrão: projetos à esquerda, conversa no centro e agentes à direita"></p>
 
-```
-/plugin marketplace add Gasouma/maestro-orquestrador-ia
-```
+## Instalar o app
 
-```
-/plugin install maestro@maestro-marketplace
-```
+Você precisa de Windows 10 ou 11 e de uma conta do Claude com acesso ao Claude Code.
 
-Abra uma sessão nova e teste com um pedido de verdade:
+1. [Baixe o Maestro-Setup.exe](https://github.com/Gasouma/maestro-orquestrador-ia/releases/latest/download/Maestro-Setup.exe) e abra o arquivo.
+2. O Windows pode avisar que o editor é desconhecido, porque o app ainda não tem assinatura digital. Só continue se o arquivo veio desta página.
+3. Escolha onde guardar seus projetos. **Só neste PC** é o mais simples e não pede conta no GitHub. A opção **GitHub** usa repositórios privados na sua conta e permite acompanhar pelo celular.
+4. Abra o Maestro e siga a Configuração, que mostra o que falta e ajuda a instalar.
 
-```
-/maestro:orquestrar pesquise 3 ferramentas de controle financeiro e escreva um comparativo de uma página
-```
+É uma versão de teste. Em computador da empresa, fale antes com a equipe de TI.
+
+## Usar o app
+
+1. Clique no botão verde **Orquestrar**, à esquerda.
+2. Dê um nome ao projeto e descreva o que você quer. Exemplo: "Comparar 3 ferramentas de controle financeiro e escrever um resumo de uma página".
+3. Leia o plano. Se gostar, responda "aprovado"; se não, diga o que mudar.
+4. Acompanhe os agentes no painel da direita.
+
+Para uma pergunta rápida, clique em **Novo** e converse normalmente. O app também transcreve áudio no próprio computador, mostra quanto do seu plano do Claude já foi usado e tem 10 temas.
 
 ## Como funciona
 
@@ -35,15 +41,6 @@ Abra uma sessão nova e teste com um pedido de verdade:
 5. **Os agentes executam**, em paralelo quando dá, e o orquestrador confere antes de entregar.
 
 Pedidos simples não passam por nada disso: o Claude responde direto.
-
-## Comandos
-
-| Comando | Para que serve |
-|---|---|
-| `/maestro:orquestrar <pedido>` | Planejar, aprovar e executar um pedido com várias partes |
-| `/maestro:projeto <Nome>: <escopo>` | Abrir um projeto com escopo, frentes de trabalho e previsões |
-| `/maestro:contexto` | Criar o seu contexto pessoal: quem você é, preferências e regras |
-| `/maestro:painel` | Abrir o app do Maestro, se estiver instalado |
 
 ## Exemplo de plano
 
@@ -71,30 +68,44 @@ Se você já tiver um agente com o mesmo nome, o seu continua valendo.
 
 ## Seu contexto é seu
 
-`/maestro:contexto` guarda quem você é, suas preferências e suas regras em `~/.claude/memoria/contexto`. Se você quiser, ele cria um repositório **privado** `maestro-contexto` na sua conta do GitHub para usar em mais de um computador. Este projeto não recebe nenhum dado seu.
+Quem você é, suas preferências e suas regras ficam em `~/.claude/memoria/contexto`, no seu computador. Se você escolher o GitHub, o Maestro cria um repositório **privado** `maestro-contexto` na sua conta para usar em mais de um computador. No app, isso faz parte da Configuração; no plugin, use `/maestro:contexto`. Este projeto não recebe nenhum dado seu.
 
-## O app para Windows
+## Segunda opção: usar pelo chat do Claude Code
 
-O app abre vários chats lado a lado, mostra quanto do seu plano já foi usado, transcreve áudio no próprio computador e tem 10 temas. É opcional: o plugin funciona sem ele.
+Não usa Windows ou prefere continuar no Claude Code? Instale só o plugin. Ele traz os mesmos agentes e o mesmo fluxo de plano e aprovação, sem o painel. Com o [Claude Code](https://code.claude.com/docs/en/setup) instalado e logado, rode dentro dele:
 
-1. Baixe o `Maestro-Setup.exe` na [página da versão mais nova](https://github.com/Gasouma/maestro-orquestrador-ia/releases/latest).
-2. O Windows pode avisar que o editor é desconhecido, porque o app ainda não tem assinatura digital. Só continue se o arquivo veio desta página.
-3. Escolha onde guardar seus projetos: só no computador ou em repositórios privados na sua conta do GitHub.
-4. Abra o Maestro e siga a Configuração, que mostra o que falta instalar.
+```
+/plugin marketplace add Gasouma/maestro-orquestrador-ia
+```
 
-Você precisa de Windows 10 ou 11 e de uma conta do Claude com acesso ao Claude Code. O app roda o Claude Code do seu computador, com a sua conta e os limites do seu plano. É uma versão de teste: em computador da empresa, fale antes com a equipe de TI.
+```
+/plugin install maestro@maestro-marketplace
+```
 
-<p align="center"><img src="imagens/app.png" alt="App do Maestro com o tema Padrão: projetos à esquerda, conversa no centro e agentes à direita"></p>
+Abra uma sessão nova e faça um pedido:
+
+```
+/maestro:orquestrar compare 3 ferramentas de controle financeiro
+```
+
+### Comandos do plugin
+
+| Comando | Para que serve |
+|---|---|
+| `/maestro:orquestrar <pedido>` | Planejar, aprovar e executar um pedido com várias partes |
+| `/maestro:projeto <Nome>: <escopo>` | Abrir um projeto com escopo, frentes de trabalho e previsões |
+| `/maestro:contexto` | Criar o seu contexto pessoal: quem você é, preferências e regras |
+| `/maestro:painel` | Abrir o app do Maestro, se estiver instalado |
 
 ## Atualizar
+
+**App:** quando sai uma versão nova, o botão **Atualizar** aparece no topo. Ele baixa o instalador desta página, confere o arquivo, troca a versão e abre o Maestro de novo. Seus chats e projetos continuam lá.
 
 **Plugin:**
 
 ```
 /plugin marketplace update maestro-marketplace
 ```
-
-**App:** quando sai uma versão nova, o botão **Atualizar** aparece no topo. Ele baixa o instalador desta página, confere o arquivo, troca a versão e abre o Maestro de novo. Seus chats e projetos continuam lá.
 
 ## Dúvidas comuns
 
@@ -104,7 +115,7 @@ Você precisa de Windows 10 ou 11 e de uma conta do Claude com acesso ao Claude 
 
 **Funciona no Mac e no Linux?** O plugin, sim. O agente `automacao-windows` e o app são só para Windows.
 
-**Como desinstalo?** `/plugin uninstall maestro@maestro-marketplace`. O seu contexto continua na sua pasta.
+**Como desinstalo?** O app, pelos Aplicativos do Windows; o plugin, com `/plugin uninstall maestro@maestro-marketplace`. Seus projetos e o seu contexto continuam nas suas pastas.
 
 Achou um problema? Abra uma [issue](https://github.com/Gasouma/maestro-orquestrador-ia/issues) com o que você pediu e o que aconteceu. Não cole senhas nem dados pessoais.
 
