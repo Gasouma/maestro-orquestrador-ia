@@ -1,0 +1,12 @@
+{
+  "name": "maestro-marketplace",
+  "description": "Maestro, orquestrador de IA by Gasouma: um coordenador e 11 especialistas para o Claude Code, em português do Brasil.",
+  "owner": { "name": "Gasouma" },
+  "plugins": [
+    {
+      "name": "maestro",
+      "source": "./maestro",
+      "description": "Orquestrador de agentes especialistas para o Claude Code (pt-BR)."
+    }
+  ]
+}

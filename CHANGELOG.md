@@ -1,0 +1,47 @@
+# Log de updates
+
+Os itens marcados com **(app)** valem para o app do Windows; **(celular)**, para o Maestro de bolso; **(plugin)**, para o plugin.
+
+## 0.3.0 (22/12/2026)
+
+### Novo
+- Fluxo orquestrador e planejador: o orquestrador junta o contexto e faz até 5 perguntas; o planejador recebe só o necessário e devolve o plano. **(plugin, app)**
+- O plano traz as permissões previstas: o que a aprovação libera e o que ainda será perguntado. **(plugin, app)**
+- `/maestro:contexto`: contexto pessoal num repositório privado da sua conta. **(plugin, app)**
+- Uso real do plano no topo, com a janela mais apertada entre 5 horas e semana; um clique mostra as duas. **(app)**
+- Limite de contexto baixo, médio ou alto, com o impacto de cada escolha. **(app)**
+- Áudio no chat, transcrito no próprio computador com o whisper.cpp. **(app)**
+- Botão Atualizar, que baixa a versão nova e confere o arquivo antes de instalar. **(app)**
+- Anatomia do chat: modelo, memória, conexões, skills e ferramentas em uso. **(app)**
+- Tema Padrão novo, com as cores do Maestro, e tema Reator, que acende uma bobina para cada agente. **(app, celular)**
+
+### Mudou
+- Opus 5.6 no orquestrador e no planejador, Sonnet 5.6 na execução.
+- As regras carregadas em cada chat ficaram bem menores, o que economiza tokens.
+- As respostas aparecem formatadas enquanto são escritas. **(app)**
+- O antigo tema Padrão agora se chama Programador. **(app, celular)**
+- Ícone novo.
+
+## 0.2.0 (17 e 18/12/2026)
+
+### Novo
+- Instalador para Windows, com a escolha entre guardar tudo no computador ou no GitHub. **(app)**
+- Configuração guiada: requisitos, login no GitHub sem terminal e manual na primeira vez. **(app)**
+- Retomada automática quando o limite de uso do plano é liberado. **(app)**
+- Maestro de bolso: acompanhar projetos, chats e agentes pelo celular. **(celular)**
+- Projetos no computador e na nuvem com a mesma memória, por repositórios privados.
+- Projetos novos começados pelo celular ganham repositório próprio sozinhos. **(celular)**
+- Chat principal que só coordena, chats especializados por frente e renovação do chat quando o contexto enche.
+- Comparação de custo entre formas de fazer antes de cada plano.
+- Primeira versão do plugin. **(plugin)**
+
+### Corrigido
+- Erro ao abrir o primeiro chat num computador novo (WinError 267). **(app)**
+- Código de login do GitHub que não aparecia. **(app)**
+- Roda de agentes parada em celulares com economia de energia. **(celular)**
+
+## 0.1.0 (15 e 16/12/2026)
+
+- Orquestrador por linha de comando: plano, execução em paralelo e revisão entre agentes.
+- App com vários chats, aprovações na tela, pausar e retomar, termômetro de contexto e aba de tokens. **(app)**
+- Terminal por chat, janelas separadas e 8 temas. **(app)**
