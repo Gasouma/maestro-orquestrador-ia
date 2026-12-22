@@ -2,6 +2,11 @@
 
 Os itens marcados com **(app)** valem para o app do Windows; **(celular)**, para o Maestro de bolso; **(plugin)**, para o plugin.
 
+## 0.3.1 (22/12/2026)
+
+- O app para Windows agora está disponível para baixar, e o botão Atualizar encontra as versões novas. **(app)**
+- Botões redondos com ícone escuro e maior, fáceis de enxergar em todos os temas. **(app)**
+
 ## 0.3.0 (22/12/2026)
 
 ### Novo

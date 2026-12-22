@@ -73,17 +73,28 @@ Se você já tiver um agente com o mesmo nome, o seu continua valendo.
 
 `/maestro:contexto` guarda quem você é, suas preferências e suas regras em `~/.claude/memoria/contexto`. Se você quiser, ele cria um repositório **privado** `maestro-contexto` na sua conta do GitHub para usar em mais de um computador. Este projeto não recebe nenhum dado seu.
 
-## O app
+## O app para Windows
 
-Existe também um app para Windows, com vários chats lado a lado, medidor de uso do plano, termômetro de contexto, áudio e 10 temas. Ele ainda não está disponível aqui: antes de abrir o download, estamos confirmando as regras da Anthropic para apps de terceiros. As novidades saem no [log de updates](CHANGELOG.md).
+O app abre vários chats lado a lado, mostra quanto do seu plano já foi usado, transcreve áudio no próprio computador e tem 10 temas. É opcional: o plugin funciona sem ele.
+
+1. Baixe o `Maestro-Setup.exe` na [página da versão mais nova](https://github.com/Gasouma/maestro-orquestrador-ia/releases/latest).
+2. O Windows pode avisar que o editor é desconhecido, porque o app ainda não tem assinatura digital. Só continue se o arquivo veio desta página.
+3. Escolha onde guardar seus projetos: só no computador ou em repositórios privados na sua conta do GitHub.
+4. Abra o Maestro e siga a Configuração, que mostra o que falta instalar.
+
+Você precisa de Windows 10 ou 11 e de uma conta do Claude com acesso ao Claude Code. O app roda o Claude Code do seu computador, com a sua conta e os limites do seu plano. É uma versão de teste: em computador da empresa, fale antes com a equipe de TI.
 
 <p align="center"><img src="imagens/app.png" alt="App do Maestro com o tema Padrão: projetos à esquerda, conversa no centro e agentes à direita"></p>
 
 ## Atualizar
 
+**Plugin:**
+
 ```
 /plugin marketplace update maestro-marketplace
 ```
+
+**App:** quando sai uma versão nova, o botão **Atualizar** aparece no topo. Ele baixa o instalador desta página, confere o arquivo, troca a versão e abre o Maestro de novo. Seus chats e projetos continuam lá.
 
 ## Dúvidas comuns
 
