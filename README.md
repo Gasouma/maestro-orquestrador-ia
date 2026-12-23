@@ -111,7 +111,7 @@ Abra uma sessão nova e faça um pedido:
 
 **Gasta mais do meu plano?** Um pedido orquestrado usa mais tokens que uma resposta direta, porque cada agente carrega o próprio contexto. Por isso o plano mostra a estimativa e compara alternativas antes.
 
-**Ele faz algo sem eu aprovar?** O plano espera o seu "aprovado", e as permissões do Claude Code continuam valendo. O plugin não desliga nenhuma proteção.
+**Ele faz algo sem eu aprovar?** O plano espera o seu "aprovado". No app, o Claude mostra num bloco as permissões da tarefa, e só o que você marcar deixa de ser perguntado. O app reconhece os comandos pelo texto, então um comando incomum pode passar sem aviso: marque só o que fizer sentido para a tarefa. A aprovação automática só liga se você escolher. O plugin não desliga nenhuma proteção.
 
 **Funciona no Mac e no Linux?** O plugin, sim. O agente `automacao-windows` e o app são só para Windows.
 

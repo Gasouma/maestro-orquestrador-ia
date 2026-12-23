@@ -2,6 +2,23 @@
 
 Os itens marcados com **(app)** valem para o app do Windows; **(celular)**, para o Maestro de bolso; **(plugin)**, para o plugin.
 
+## 0.3.5 (23/12/2026)
+
+### Novo
+- Aprovações num bloco só: antes de agir, o Claude lista tudo de que a tarefa vai precisar, e você libera de uma vez. Apagar, instalar, mexer no Windows e publicar vêm desmarcados e valem só até o fim da resposta. **(app)**
+- Aprovação automática, opcional: o Claude Code avalia cada ação e barra ou pergunta as arriscadas. Fica em Configuração, Aprovações. **(app)**
+- Chat sem código na tela: as ações viram uma linha, como "Leu 2 arquivos e rodou 1 comando". Para ver tudo, marque "Mostrar detalhes do raciocínio" na engrenagem do chat. **(app)**
+- Mensagem com o Claude trabalhando: ele lê na etapa seguinte, sem parar o trabalho. **(app)**
+- Cartão com a pergunta e os botões de resposta quando o Claude precisa de uma decisão. **(app)**
+- Sugestão do que escrever quando fica uma pendência, com o botão "Usar no chat". **(app)**
+
+### Corrigido
+- Imagens grandes não derrubam mais a conversa. **(app)**
+- Quando a conexão cai, o chat não fica mais preso em "trabalhando". **(app)**
+- O aviso de contexto cheio mostra a mesma porcentagem do termômetro. **(app)**
+- O título do chat não mistura mais a lista de anexos. **(app)**
+- Voz: não corta em pausas curtas, não repete texto e usa a transcrição do PC mais cedo se o Windows não responder. **(app)**
+
 ## 0.3.4 (22/12/2026)
 
 - Voz: o Maestro percebe o fim da fala pelo volume, mesmo quando o ditado do Windows não responde. **(app)**
