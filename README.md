@@ -29,6 +29,9 @@ Você precisa de Windows 10 ou 11 e de uma conta do Claude com acesso ao Claude 
 2. Dê um nome ao projeto e descreva o que você quer. Exemplo: "Comparar 3 ferramentas de controle financeiro e escrever um resumo de uma página".
 3. Leia o plano. Se gostar, responda "aprovado"; se não, diga o que mudar.
 4. Acompanhe os agentes no painel da direita.
+5. Se quiser, clique na roda de tokens: o Maestro vira um widget na tela, onde você vê os chats, responde e aprova pedidos.
+
+Ao fechar a janela, o Maestro continua nos ícones ocultos do Windows, ao lado do relógio. Para encerrar, clique no ícone com o botão direito.
 
 Para uma pergunta rápida, clique em **Novo** e converse normalmente. O app também aceita mensagens por voz (pelo ditado do Windows, que usa o serviço da Microsoft, ou só no seu computador), mostra quanto do seu plano do Claude já foi usado e tem 10 temas.
 

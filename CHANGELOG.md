@@ -2,6 +2,27 @@
 
 Os itens marcados com **(app)** valem para o app do Windows; **(celular)**, para o Maestro de bolso; **(plugin)**, para o plugin.
 
+## 0.3.6 (27/12/2026)
+
+### Novo
+- Roda de tokens com um mascote em cada tema: mostra o uso do Claude Code em tempo real, com os limites de 5 horas e da semana. **(app)**
+- Roda solta na tela: clique nela e o Maestro vira um widget. Dá para ver o que cada chat está fazendo, abrir o chat principal de cada projeto, responder por texto ou voz e aprovar pedidos. **(app)**
+- Maestro em segundo plano: ao fechar a janela, ele fica nos ícones ocultos do Windows e os chats seguem trabalhando. Para encerrar, clique no ícone com o botão direito. Dá para mudar em Configuração, Ao fechar a janela. **(app)**
+- Chats do PC no celular: leia, responda e aprove pelo app do Claude. Ligue em Configuração, Chats no celular. **(app)**
+- Novidades da versão: esta janela aparece uma vez depois de cada atualização. **(app)**
+- Termômetro do contexto com duas marcas: dourada em 75% (sobrecarga) e vermelha em cerca de 92% (compactação automática). **(app)**
+- Transcrição de voz no PC com modelos maiores, que erram menos. **(app)**
+- Aviso de versão nova e botão Atualizar. **(celular)**
+
+### Mudou
+- O Maestro abre sem criar um chat novo. **(app)**
+
+### Corrigido
+- Os botões de instalar o kit e de publicar o Maestro de bolso voltaram a funcionar. **(app)**
+- A resposta final não some mais da tela depois da compactação automática. **(app)**
+- Se a conexão com o Claude cair, a mensagem é reenviada sozinha. **(app)**
+- O termômetro mostra o contexto ao reabrir um chat e durante o trabalho. **(app)**
+
 ## 0.3.5 (23/12/2026)
 
 ### Novo
