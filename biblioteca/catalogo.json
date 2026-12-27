@@ -1,0 +1,183 @@
+{
+ "perfis": [
+  {
+   "id": "programador",
+   "nome": "Programador sênior",
+   "descricao": "Revisa código, acha a causa dos erros e testa antes de entregar.",
+   "skills": [
+    {
+     "id": "code-review-and-quality",
+     "o_que_faz": "Revisão de código em cinco pontos",
+     "agentes": [
+      "programador-python",
+      "especialista"
+     ],
+     "origem": "https://github.com/addyosmani/agent-skills/tree/702dac3bb2282d8c88c003acb15070e21331cd08/skills/code-review-and-quality",
+     "licenca": "MIT",
+     "tokens_ao_usar": 5440
+    },
+    {
+     "id": "debugging-and-error-recovery",
+     "o_que_faz": "Encontrar a causa de um erro",
+     "agentes": [
+      "programador-python",
+      "especialista"
+     ],
+     "origem": "https://github.com/addyosmani/agent-skills/tree/702dac3bb2282d8c88c003acb15070e21331cd08/skills/debugging-and-error-recovery",
+     "licenca": "MIT",
+     "tokens_ao_usar": 2829
+    },
+    {
+     "id": "test-driven-development",
+     "o_que_faz": "Escrever o teste antes do código",
+     "agentes": [
+      "programador-python"
+     ],
+     "origem": "https://github.com/addyosmani/agent-skills/tree/702dac3bb2282d8c88c003acb15070e21331cd08/skills/test-driven-development",
+     "licenca": "MIT",
+     "tokens_ao_usar": 4350
+    }
+   ]
+  },
+  {
+   "id": "seguranca",
+   "nome": "Segurança",
+   "descricao": "Procura falhas em logins, dados e programas de terceiros.",
+   "skills": [
+    {
+     "id": "security-and-hardening",
+     "o_que_faz": "Proteger programas e dados",
+     "agentes": [
+      "especialista"
+     ],
+     "origem": "https://github.com/addyosmani/agent-skills/tree/702dac3bb2282d8c88c003acb15070e21331cd08/skills/security-and-hardening",
+     "licenca": "MIT",
+     "tokens_ao_usar": 4399
+    }
+   ]
+  },
+  {
+   "id": "design",
+   "nome": "Design de páginas",
+   "descricao": "Dá identidade visual própria a sites e telas.",
+   "skills": [
+    {
+     "id": "frontend-design",
+     "o_que_faz": "Direção visual de páginas e telas",
+     "agentes": [
+      "programador-python"
+     ],
+     "origem": "https://github.com/anthropics/skills/tree/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design",
+     "licenca": "Apache-2.0",
+     "tokens_ao_usar": 2348
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "nome": "Marketing profissional",
+   "descricao": "Planeja campanhas, pesquisa clientes e escreve textos de venda.",
+   "skills": [
+    {
+     "id": "marketing-plan",
+     "o_que_faz": "Plano de marketing completo",
+     "agentes": [
+      "gerente-projetos"
+     ],
+     "origem": "https://github.com/coreyhaines31/marketingskills/tree/52e78c716af775e50b80f72025413872aa0b09b5/skills/marketing-plan",
+     "licenca": "MIT",
+     "tokens_ao_usar": 6882
+    },
+    {
+     "id": "copywriting",
+     "o_que_faz": "Textos de venda e páginas",
+     "agentes": [
+      "redator"
+     ],
+     "origem": "https://github.com/coreyhaines31/marketingskills/tree/52e78c716af775e50b80f72025413872aa0b09b5/skills/copywriting",
+     "licenca": "MIT",
+     "tokens_ao_usar": 4654
+    },
+    {
+     "id": "customer-research",
+     "o_que_faz": "Pesquisa com clientes",
+     "agentes": [
+      "pesquisador"
+     ],
+     "origem": "https://github.com/coreyhaines31/marketingskills/tree/52e78c716af775e50b80f72025413872aa0b09b5/skills/customer-research",
+     "licenca": "MIT",
+     "tokens_ao_usar": 3642
+    }
+   ]
+  },
+  {
+   "id": "projetos",
+   "nome": "Gestão de projetos",
+   "descricao": "Divide o trabalho em etapas pequenas e verificáveis.",
+   "skills": [
+    {
+     "id": "planning-and-task-breakdown",
+     "o_que_faz": "Dividir um projeto em tarefas",
+     "agentes": [
+      "gerente-projetos"
+     ],
+     "origem": "https://github.com/addyosmani/agent-skills/tree/702dac3bb2282d8c88c003acb15070e21331cd08/skills/planning-and-task-breakdown",
+     "licenca": "MIT",
+     "tokens_ao_usar": 2670
+    }
+   ]
+  },
+  {
+   "id": "dados",
+   "nome": "Análise de dados",
+   "descricao": "Transforma números em conclusões claras.",
+   "skills": [
+    {
+     "id": "data-storytelling",
+     "o_que_faz": "Apresentar dados com clareza",
+     "agentes": [
+      "analista-dados"
+     ],
+     "origem": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/business-analytics/skills/data-storytelling",
+     "licenca": "MIT",
+     "tokens_ao_usar": 530
+    }
+   ]
+  },
+  {
+   "id": "documentacao",
+   "nome": "Documentação",
+   "descricao": "Registra decisões e mantém os manuais em dia.",
+   "skills": [
+    {
+     "id": "documentation-and-adrs",
+     "o_que_faz": "Documentar decisões e mudanças",
+     "agentes": [
+      "documentador"
+     ],
+     "origem": "https://github.com/addyosmani/agent-skills/tree/702dac3bb2282d8c88c003acb15070e21331cd08/skills/documentation-and-adrs",
+     "licenca": "MIT",
+     "tokens_ao_usar": 3419
+    }
+   ]
+  },
+  {
+   "id": "idiomas",
+   "nome": "Idiomas",
+   "descricao": "Traduz e adapta textos com naturalidade.",
+   "skills": [
+    {
+     "id": "idiomas",
+     "o_que_faz": "Tradução e adaptação de textos",
+     "agentes": [
+      "redator",
+      "revisor-texto"
+     ],
+     "origem": "Maestro",
+     "licenca": "a mesma do Maestro",
+     "tokens_ao_usar": 414
+    }
+   ]
+  }
+ ]
+}

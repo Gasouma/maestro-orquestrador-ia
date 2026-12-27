@@ -2,6 +2,24 @@
 
 Os itens marcados com **(app)** valem para o app do Windows; **(celular)**, para o Maestro de bolso; **(plugin)**, para o plugin.
 
+## 0.3.7 (27/12/2026)
+
+### Novo
+- Skills por escolha: instruções prontas que ensinam um jeito de trabalhar aos agentes. São 8 perfis, como programador sênior, marketing, análise de dados e idiomas, e cada um só gasta tokens quando é usado. No primeiro uso o Maestro pergunta quais você quer; depois, fica em Configuração, Agentes e skills. **(app)**
+- Avaliar uma skill por link: cole um endereço do GitHub e veja prós, contras, licença e sinais de risco. Nada é instalado antes de você clicar em Incluir. **(app)**
+- Conversa leve: um chat para perguntas rápidas, sem a memória, as regras nem os agentes do projeto. Gasta menos tokens. **(app)**
+- Escolha perto do limite de contexto: compactar assim que possível ou ultrapassar o limite só naquele chat, com o aviso de que o gasto aumenta. Aparece também no widget. **(app)**
+- Roda de tokens no celular, na lista de projetos e em cada projeto. Para receber, publique de novo o Maestro de bolso em Configuração. **(celular)**
+
+### Mudou
+- As skills da pasta pessoal do Claude Code agora começam desligadas nos chats do Maestro, para gastar menos. Ligue as que usa em Configuração, Agentes e skills. As de cada projeto continuam valendo. **(app)**
+- Compactar com agentes trabalhando não os interrompe mais: a compactação espera eles terminarem. **(app)**
+
+### Corrigido
+- O que você manda pelo celular aparece no PC durante a resposta, e o fim da resposta é avisado sem demora. **(app)**
+- Uma janela parada em segundo plano não atrasa mais os outros chats. **(app)**
+- Trocar de tema ou de opção não mostra mais um aviso falso de conexão encerrada. **(app)**
+
 ## 0.3.6 (27/12/2026)
 
 ### Novo

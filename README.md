@@ -33,7 +33,7 @@ Você precisa de Windows 10 ou 11 e de uma conta do Claude com acesso ao Claude 
 
 Ao fechar a janela, o Maestro continua nos ícones ocultos do Windows, ao lado do relógio. Para encerrar, clique no ícone com o botão direito.
 
-Para uma pergunta rápida, clique em **Novo** e converse normalmente. O app também aceita mensagens por voz (pelo ditado do Windows, que usa o serviço da Microsoft, ou só no seu computador), mostra quanto do seu plano do Claude já foi usado e tem 10 temas.
+Para uma pergunta rápida, clique em **Conversa leve**, que gasta menos tokens; para conversar com tudo do projeto, clique em **Novo**. O app também aceita mensagens por voz (pelo ditado do Windows, que usa o serviço da Microsoft, ou só no seu computador), mostra quanto do seu plano do Claude já foi usado e tem 10 temas.
 
 ## Como funciona
 
@@ -68,6 +68,12 @@ Pedidos simples não passam por nada disso: o Claude responde direto.
 | especialista | Problemas difíceis, com o modelo mais forte |
 
 Se você já tiver um agente com o mesmo nome, o seu continua valendo.
+
+## Skills: você escolhe
+
+Uma skill é um conjunto de instruções que ensina um jeito de trabalhar a um agente. O app começa sem nenhuma e, no primeiro uso, oferece 8 perfis: programador sênior, segurança, design de páginas, marketing, gestão de projetos, análise de dados, documentação e idiomas.
+
+Em **Configuração, Agentes e skills** você muda a escolha e avalia outras: cole um link do GitHub e o Maestro mostra prós, contras, licença e sinais de risco. A avaliação ajuda, mas não garante que a skill seja segura; inclua só o que vier de quem você confia.
 
 ## Seu contexto é seu
 
@@ -124,4 +130,4 @@ Achou um problema? Abra uma [issue](https://github.com/Gasouma/maestro-orquestra
 
 ## Licença
 
-Uso livre, inclusive no trabalho. Você pode adaptar e compartilhar, mas não vender: [MIT com Commons Clause](LICENSE). Os agentes derivam de [awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents), da VoltAgent (MIT).
+Uso livre, inclusive no trabalho. Você pode adaptar e compartilhar, mas não vender: [MIT com Commons Clause](LICENSE). Os agentes derivam de [awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents), da VoltAgent (MIT). As skills dos perfis vêm de [agent-skills](https://github.com/addyosmani/agent-skills), [marketingskills](https://github.com/coreyhaines31/marketingskills) e [agents](https://github.com/wshobson/agents) (MIT) e de [skills](https://github.com/anthropics/skills), da Anthropic (Apache 2.0); a licença de cada uma vai junto. A de idiomas é do próprio Maestro.
