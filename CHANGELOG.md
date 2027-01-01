@@ -2,6 +2,28 @@
 
 Os itens marcados com **(app)** valem para o app do Windows; **(celular)**, para o Maestro de bolso; **(plugin)**, para o plugin.
 
+## 0.3.8 (01/01/2027)
+
+**Instalou o Maestro numa pasta diferente da sugerida?** O botão Atualizar das versões até a 0.3.7 não funciona nesse caso. Baixe o `Maestro-Setup.exe` desta versão e instale na mesma pasta, uma única vez. Seus chats, projetos e agentes continuam como estão. **(app)**
+
+### Novo
+- Voz leve: transcreve a sua fala no próprio PC, sem placa de vídeo. É um download de 35 MB, feito só se você escolher a opção em Configuração, Áudio no chat. Nos nossos testes em português, errou tanto quanto o modelo Preciso e foi cerca de 8 vezes mais rápida sem placa de vídeo. Usa o TinyASR, do Telegram, que é baixado da página oficial e tem licença própria (GPL-3.0). **(app)**
+- Microfone no Maestro de bolso, para pedir algo ou descrever um projeto novo. O áudio não sai do celular. Para receber, publique de novo o Maestro de bolso em Configuração. **(celular)**
+- Escolha dos agentes no primeiro uso: manter os 11 agentes padrão, escolher quais ficam ativos ou não usar nenhum por enquanto. Depois, dá para ligar e desligar cada um em Configuração, Agentes e skills. **(app)**
+- Puxe o canto da roda ou do painel do widget para mudar o tamanho. **(app)**
+
+### Mudou
+- O Maestro abre mais rápido, e a janela aparece logo, com um aviso enquanto o resto carrega. **(app)**
+- As animações gastam bem menos processador. No tema mais pesado, o uso caiu para cerca de um oitavo. **(app)**
+- Soltar a roda na tela e guardá-la de volta ficou quase imediato. **(app)**
+
+### Corrigido
+- O botão Atualizar funciona em qualquer pasta escolhida na instalação. **(app)**
+- No widget, o painel não anda nem estica mais enquanto você muda o tamanho da roda, e a roda não sai do lugar. **(app)**
+- Em telas baixas, a roda grande não espreme mais o painel do widget. **(app)**
+- Abrir um chat, a Orquestra ou os Tokens em outra janela abre uma janela do próprio Maestro, com o seu tema, e não mais o navegador. **(app)**
+- Conversas de um projeto abertas fora da pasta dele, como tarefas agendadas, aparecem dentro do projeto, e não mais em "Sem pasta". **(app)**
+
 ## 0.3.7 (27/12/2026)
 
 ### Novo

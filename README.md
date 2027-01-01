@@ -33,7 +33,7 @@ Você precisa de Windows 10 ou 11 e de uma conta do Claude com acesso ao Claude 
 
 Ao fechar a janela, o Maestro continua nos ícones ocultos do Windows, ao lado do relógio. Para encerrar, clique no ícone com o botão direito.
 
-Para uma pergunta rápida, clique em **Conversa leve**, que gasta menos tokens; para conversar com tudo do projeto, clique em **Novo**. O app também aceita mensagens por voz (pelo ditado do Windows, que usa o serviço da Microsoft, ou só no seu computador), mostra quanto do seu plano do Claude já foi usado e tem 10 temas.
+Para uma pergunta rápida, clique em **Conversa leve**, que gasta menos tokens; para conversar com tudo do projeto, clique em **Novo**. O app também aceita mensagens por voz (pelo ditado do Windows, que usa o serviço da Microsoft, ou só no seu computador, mesmo sem placa de vídeo), mostra quanto do seu plano do Claude já foi usado e tem 10 temas.
 
 ## Como funciona
 
