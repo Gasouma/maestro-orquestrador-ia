@@ -2,6 +2,13 @@
 
 Os itens marcados com **(app)** valem para o app do Windows; **(celular)**, para o Maestro de bolso; **(plugin)**, para o plugin.
 
+## 0.3.9 (02/01/2027)
+
+### Corrigido
+- As animações voltaram a ser fluidas em todo o app. A 0.3.8 limitava os quadros por segundo para poupar o processador, e o movimento ficava travado. Com a janela visível, o Maestro volta a usar mais processador do que na 0.3.8. **(app)**
+- Cada projeto mostra a conversa guardada mesmo sem chat aberto. Antes, conversas feitas no app do Claude sumiam da lista quando ele era fechado. **(app)**
+- Clicar num projeto continua a conversa guardada dele, em vez de abrir um chat vazio. Se ela foi feita no app do Claude, continua numa cópia, e a original não muda. **(app)**
+
 ## 0.3.8 (01/01/2027)
 
 **Instalou o Maestro numa pasta diferente da sugerida?** O botão Atualizar das versões até a 0.3.7 não funciona nesse caso. Baixe o `Maestro-Setup.exe` desta versão e instale na mesma pasta, uma única vez. Seus chats, projetos e agentes continuam como estão. **(app)**
