@@ -2,6 +2,12 @@
 
 Os itens marcados com **(app)** valem para o app do Windows; **(celular)**, para o Maestro de bolso; **(plugin)**, para o plugin.
 
+## 0.3.10 (02/01/2027)
+
+### Corrigido
+- O chat do widget aceita digitação sempre que está aberto. Antes, depois de ir a outra janela e voltar, ele podia parar de receber o que você digitava. **(app)**
+- A roda aparece ao ser solta mesmo com o computador ocupado. Antes, o widget podia ficar preso fora da tela. **(app)**
+
 ## 0.3.9 (02/01/2027)
 
 ### Corrigido
